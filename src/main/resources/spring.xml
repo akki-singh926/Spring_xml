@@ -1,0 +1,14 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+
+       http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="alien" class="org.example.Alien" autowire="byType" >
+       <property name="comp" ref="comp2"></property>
+
+    </bean>
+    <bean id="comp1" class="org.example.Desktop" primary="true"></bean>
+    <bean id="comp2" class="org.example.Laptop" lazy-init="true"></bean>
+
+</beans>
